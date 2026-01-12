@@ -112,7 +112,7 @@ This allows the analyzer to be tested repeatably under known conditions and make
 - Failure burst detection uses a sliding window implemented with a deque, providing amortized O(1) updates per event
 - Events are analyzed in source order unless explicitly sorted via CLI
 - Analysis logic is decoupled from ingestion, allowing additional data sources to be added without refactoring
-- The internal Event model provides a stable abstraction boundary between ingestion and analysis
+- The internal `Event` model provides a stable abstraction boundary between ingestion and analysis
 
 ---
 
@@ -132,7 +132,7 @@ The absence of UI and external dependencies is deliberate.
 
 ## Future Extensions
 
-- Ingest additional sources (JSON logs, public APIs) normalized into the same internal Event model
+- Ingest additional sources (JSON logs, public APIs) normalized into the same internal `Event` model
 - Emit structured output (e.g., JSON reports) for integration with other tooling
 - Add per-component failure burst analysis
 - Support configurable anomaly thresholds via CLI arguments
